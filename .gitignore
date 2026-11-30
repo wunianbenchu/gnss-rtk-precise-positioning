@@ -1,0 +1,38 @@
+# ---------------------------------------------------------------
+#  编译中间文件 / 可执行文件 / 调试产物（Visual Studio 2022）
+# ---------------------------------------------------------------
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.log
+*.tlog
+*.lastbuildstate
+*.recipe
+*.iobj
+*.ipdb
+
+# 编译输出目录与 VS 本地配置
+x64/
+Win32/
+Debug/
+Release/
+.vs/
+*.vcxproj.user
+*.VC.db
+*.VC.opendb
+
+# 结果输出（由程序运行生成，可重新生成；如需保留示例结果请注释下一行）
+# 05_output.txt
+# 05_statistics.txt
+
+# 临时文件
+*.tmp
+*.bak
+*~
+Thumbs.db
+desktop.ini
